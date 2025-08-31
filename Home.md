@@ -1,1 +1,2 @@
 # Wiki Equipo 4
+- [Propuesta Santiago Chavarro - 20231020219](https://www.canva.com/design/DAGxrsz7L8s/TcjfVow0qwXEpq9d9O8eyA/edit?utm_content=DAGxrsz7L8s&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
