@@ -1,4 +1,4 @@
-# Wiki Equipo 1
+# Wiki Equipo 4
 
 1. [Propuestas individuales proyecto curso](Propuestas-individuales-proyecto-curso)
 2. [Propuesta consolidada proyecto (video)](Propuesta-consolidada-proyecto)
