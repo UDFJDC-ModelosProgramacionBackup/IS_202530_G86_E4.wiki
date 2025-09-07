@@ -7,7 +7,7 @@
 <details>
 <summary>Propuesta consolidada proyecto</summary>
 
-- [Link video: ]()
+- [Link video: ](https://www.youtube.com/watch?v=azWSIGP-k-U)
 
 </details>
 
