@@ -21,6 +21,6 @@ Aquí encontrarás toda la información organizada por fases del proyecto.
 ---
 
 <p align="center">
-  ✨ Equipo 4 - Ingeniería de Software ✨
+  ✨ Equipo 4 - DiviPay- Ingeniería de Software ✨
 </p>
 
