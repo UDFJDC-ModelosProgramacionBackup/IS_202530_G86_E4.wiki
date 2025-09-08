@@ -17,3 +17,10 @@ Aquí encontrarás toda la información organizada por fases del proyecto.
 
 4. 📊 [Project Management Plan](./Project-Management-Plan)  
    Documento de gestión del proyecto con cronograma y responsabilidades.
+
+---
+
+<p align="center">
+  ✨ Equipo 4 - Ingeniería de Software ✨
+</p>
+
