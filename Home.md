@@ -1,6 +1,19 @@
-# Wiki Equipo 4
+# 📘 Wiki - Equipo 4
 
-1. [Propuestas individuales proyecto curso](Propuestas-individuales-proyecto-curso)
-2. [Propuesta consolidada proyecto (video)](Propuesta-consolidada-proyecto)
-3. [Lanzamiento ciclo 1](Lanzamiento-ciclo-1)
-4. [Project Management Plan](Project-Management-Plan)
+Bienvenido al espacio de documentación del **Proyecto de Ingeniería de Software** del Equipo 4.  
+Aquí encontrarás toda la información organizada por fases del proyecto.
+
+
+## 📑 Índice de Contenidos
+
+1. 📄 [Propuestas individuales proyecto curso](./Propuestas-individuales-proyecto-curso)  
+   Recopilación de ideas y propuestas iniciales de cada integrante.
+
+2. 🎥 [Propuesta consolidada proyecto (video)](./Propuesta-consolidada-proyecto)  
+   Video explicativo de la propuesta final del equipo.
+
+3. 🚀 [Lanzamiento ciclo 1](./Lanzamiento-ciclo-1)  
+   Actividades y entregables de la primera fase del proyecto.
+
+4. 📊 [Project Management Plan](./Project-Management-Plan)  
+   Documento de gestión del proyecto con cronograma y responsabilidades.
