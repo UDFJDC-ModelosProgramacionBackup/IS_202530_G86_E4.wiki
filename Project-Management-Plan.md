@@ -18,3 +18,6 @@ En este documento se establecen los **objetivos, cronograma, responsables y recu
 - Chavarro Santiago  
 - Tabares Mauricio  
 ---
+<p align="center">
+  ✨ <i>“Equipo 4 - DiviPay - Ingeniería de Software”</i> ✨  
+</p>
