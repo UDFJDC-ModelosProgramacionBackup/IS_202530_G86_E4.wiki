@@ -34,3 +34,8 @@ El video cubre los siguientes puntos:
 ---
 
 📄 Esta propuesta fue consolidada a partir de las ideas individuales y representa la visión conjunta del **Equipo 4**.
+---
+
+<p align="center">
+  ✨ <i>“Equipo 4 - DiviPay- Ingeniería de Software”</i> ✨  
+</p>
