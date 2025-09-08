@@ -15,7 +15,7 @@ Aquí encontrarás toda la información organizada por fases del proyecto.
 3. 🚀 [Lanzamiento ciclo 1](./Lanzamiento-ciclo-1)  
    Actividades y entregables de la primera fase del proyecto.
 
-4. 📊 [Project Management Plan](./Project-Management-Plan)  
+4. 📊 [Project Management Plan DiviPay](./Project-Management-Plan)  
    Documento de gestión del proyecto con cronograma y responsabilidades.
 
 ---
