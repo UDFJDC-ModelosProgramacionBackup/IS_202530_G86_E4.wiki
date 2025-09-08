@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E4/blob/main/logo.png" width="200"/>
+</p>
+
 # 📚 Wiki Equipo 4
 
 ## 🗂 Secciones
