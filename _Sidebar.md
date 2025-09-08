@@ -1,15 +1,15 @@
 # 📚 Wiki Equipo 4
 
 ## 🗂 Secciones
-**- 📄 [Propuestas individuales](./Propuestas-individuales-proyecto-curso)**
-**- 🎥 [Propuesta consolidada (video)](./Propuesta-consolidada-proyecto)**
-**- 🚀 [Lanzamiento ciclo 1](./Lanzamiento-ciclo-1)**
-**- 📊 [Project Management Plan](./Project-Management-Plan)**
+- 📄 [Propuestas individuales](./Propuestas-individuales-proyecto-curso)
+- 🎥 [Propuesta consolidada (video)](./Propuesta-consolidada-proyecto)
+- 🚀 [Lanzamiento ciclo 1](./Lanzamiento-ciclo-1)
+- 📊 [Project Management Plan](./Project-Management-Plan)
 
 ---
 
 ## 🔗 Navegación
-**- 🏠 [Inicio](./Home)**
-**- 🔙 [Repositorio](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E4)**
-**- 📝 [Issues](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E4/issues)**
-**- 📌 [Pull Requests](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E4/pulls)**
+- 🏠 [Inicio](./Home)
+- 🔙 [Repositorio](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E4)
+- 📝 [Issues](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E4/issues)
+- 📌 [Pull Requests](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E4/pulls)
