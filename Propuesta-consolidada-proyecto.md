@@ -37,5 +37,5 @@ El video cubre los siguientes puntos:
 ---
 
 <p align="center">
-  ✨ <i>“Equipo 4 - DiviPay- Ingeniería de Software”</i> ✨  
+  ✨ <i>“Equipo 4 - DiviPay - Ingeniería de Software”</i> ✨  
 </p>
