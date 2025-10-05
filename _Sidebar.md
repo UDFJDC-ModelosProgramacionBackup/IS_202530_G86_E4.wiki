@@ -9,6 +9,7 @@
 - 🎥 [Propuesta consolidada (video)](./Propuesta-consolidada-proyecto)
 - 🚀 [Lanzamiento ciclo 1](./Lanzamiento-ciclo-1)
 - 📊 [Project Management Plan DiviPay](./Project-Management-Plan)
+- 📘 [SRS – Software Requirements Specification DiviPay](./Software-Requirements-Specs)
 
 ---
 
