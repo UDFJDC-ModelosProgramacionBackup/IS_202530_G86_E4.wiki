@@ -1,8 +1,8 @@
 # 🧾 Software Requirements Specification (SRS)
 
 ## 📘 Introducción
-En este documento se presentan los **requisitos del sistema** para el proyecto **DiviPay**.  
-El contenido completo puede consultarse en el enlace oficial:
+El presente documento describe de forma detallada los **requisitos funcionales y no funcionales** del sistema **DiviPay**, una aplicación destinada a facilitar pagos compartidos entre usuarios.  
+El SRS sirve como guía para el desarrollo, pruebas y validación del producto.
 
 --- 
 
