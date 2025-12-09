@@ -22,6 +22,7 @@ Aquí encontrarás toda la información organizada por fases del proyecto.
    Documento que define qué debe hacer el sistema de software y cómo debe comportarse.
 
 6. 📘 [SDD - Software Design Document DiviPay](./SDD-‐-System-Design-Document)
+   Documento que define la arquitectura del sistema y los diagramas requeridos para su entendimiento.
 
 7. 🔨 [Pruebas](./Pruebas)
    Documento que especifica los errores detectados y sus correciones.
