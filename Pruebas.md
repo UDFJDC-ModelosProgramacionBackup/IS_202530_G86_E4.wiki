@@ -1,45 +1,26 @@
-# Informe de Resultados de Pruebas y Correcciones Aplicadas
+# Informe de Resultados de Pruebas
 
-## Resumen
-Después de realizar un conjunto de pruebas de seguridad en la aplicación **Divi Pay**, se identificaron varias vulnerabilidades que comprometían la integridad y seguridad del sistema. A continuación, se describen las incidencias detectadas y las acciones correctivas implementadas.
+Reporte de Análisis de Calidad
+El proyecto ha superado la validación del Quality Gate![alt](url). El análisis contiene advertencias que requieren revisión adicional.
 
----
+Métricas de Código
+El proyecto consta de 3,190 líneas de código distribuidas en 43 archivos, con 121 funciones y 34 clases. El código contiene 1,005 declaraciones (statements) con 204 líneas de comentarios, representando un 6.0% de documentación.​
 
-## 1. IDOR en Grupos de Pago
-**Descripción:**  
-Se detectó una vulnerabilidad del tipo *Insecure Direct Object Reference (IDOR)* en los grupos de pago. Un usuario que no pertenecía a un grupo podía visualizar los gastos del mismo, accediendo directamente a recursos restringidos mediante manipulación del identificador.
+Resultados por Categoría
+- Seguridad: 0 problemas abiertos (calificación A)
 
-**Corrección:**  
-Se implementó un control de acceso basado en el contexto del usuario autenticado, validando la pertenencia al grupo antes de permitir la visualización de los gastos. Se añadieron pruebas unitarias y de integración para prevenir futuras regresiones.
+- Confiabilidad: 29 problemas abiertos (calificación C)
 
----
+- Mantenibilidad: 41 problemas abiertos (calificación A)
 
-## 2. Inyección SQL en el Módulo de Login
-**Descripción:**  
-Durante las pruebas de entrada se identificó una vulnerabilidad de *SQL Injection* en el formulario de inicio de sesión, permitiendo la ejecución de consultas no autorizadas.
+- Security Hotspots: 0 puntos críticos detectados (calificación A)
 
-**Corrección:**  
-Se actualizaron las consultas SQL a consultas preparadas (parametrizadas) y se aplicó una validación estricta de los datos de entrada. Además, se reforzaron las políticas de registro y monitoreo de intentos fallidos.
+# Esfuerzo de Remediación Requerido
+Problemas de Confiabilidad (29 issues): La resolución de estos problemas requiere entre 10 y 35 minutos por issue. Los problemas más simples (archivos de ~70-100 líneas) necesitan aproximadamente 10-20 minutos, mientras que los componentes más complejos (archivos de ~150-300 líneas) demandan entre 20 y 35 minutos de corrección. El tiempo total estimado considerando la distribución mostrada es de aproximadamente 4-5 horas de trabajo.​
 
----
+Problemas de Mantenibilidad (41 issues): La mayoría de estos issues tienen una deuda técnica baja, requiriendo solo 10 minutos de corrección cada uno. Sin embargo, existe un problema crítico en un archivo grande (aproximadamente 400 líneas) que requiere 1 hora y 10 minutos de remediación. Los issues restantes se distribuyen en componentes pequeños que demandan entre 10 minutos y 15 minutos. El esfuerzo total estimado es de aproximadamente 6-7 horas.
 
-## 3. Error al Registrar Usuarios (Versión de bcrypt)
-**Descripción:**  
-La versión del módulo *bcrypt* utilizada en el servidor presentaba incompatibilidades que impedían el registro exitoso de nuevos usuarios.
 
-**Corrección:**  
-Se actualizó la dependencia a una versión estable y compatible con el entorno actual. Posteriormente, se realizaron pruebas de regresión para confirmar el correcto funcionamiento del proceso de registro.
+<img width="286" height="389" alt="image" src="https://github.com/user-attachments/assets/f180bfe4-ac39-4130-b275-8a1e4b7e9218" />
+<img width="994" height="548" alt="image" src="https://github.com/user-attachments/assets/74f4632e-3bb5-4b10-990e-bf96629c72fd" />
 
----
-
-## 4. Validación de Correo en el Registro
-**Descripción:**  
-El formulario de registro no notificaba al usuario cuando el correo electrónico ingresado no era válido, lo que provocaba confusión y errores en el flujo de creación de cuenta.
-
-**Corrección:**  
-Se implementó una validación en el cliente y servidor que informa en tiempo real si el correo no cumple con el formato o dominio válido. También se añadió un mensaje claro de retroalimentación visible en la interfaz.
-
----
-
-## Conclusión
-Los errores fueron atendidos satisfactoriamente, mejorando tanto la seguridad como la experiencia de usuario.
