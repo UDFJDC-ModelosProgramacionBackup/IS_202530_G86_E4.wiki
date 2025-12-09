@@ -27,7 +27,7 @@ Aquí encontrarás toda la información organizada por fases del proyecto.
 7. 🔨 [Pruebas](./Pruebas)
    Documento que especifica los errores detectados y sus correciones.
 
-8. [Video Lanzamiento] (./Video-Presentación)
+8. [Video Lanzamiento](./Video-Presentación)
    Video descriptivo de la página DiviPay con sus funcionalidades, métricas y retos.
 
 ---
