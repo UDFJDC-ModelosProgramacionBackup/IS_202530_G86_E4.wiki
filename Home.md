@@ -21,7 +21,9 @@ Aquí encontrarás toda la información organizada por fases del proyecto.
 5. 📘 [SRS – Software Requirements Specification DiviPay](./Software-Requirements-Specs)  
    Documento que define qué debe hacer el sistema de software y cómo debe comportarse.
 
-6. 🔨 [Pruebas](./Pruebas)
+6. 📘 [SDD - Software Design Document DiviPay](./SDD-‐-System-Design-Document)
+
+7. 🔨 [Pruebas](./Pruebas)
    Documento que especifica los errores detectados y sus correciones.
 
 ---
