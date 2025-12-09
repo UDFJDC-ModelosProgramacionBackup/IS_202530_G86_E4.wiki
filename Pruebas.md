@@ -1,12 +1,12 @@
 # Informe de Resultados de Pruebas
 
-Reporte de Análisis de Calidad
+# Reporte de Análisis de Calidad
 El proyecto ha superado la validación del Quality Gate![alt](url). El análisis contiene advertencias que requieren revisión adicional.
 
-Métricas de Código
+# Métricas de Código
 El proyecto consta de 3,190 líneas de código distribuidas en 43 archivos, con 121 funciones y 34 clases. El código contiene 1,005 declaraciones (statements) con 204 líneas de comentarios, representando un 6.0% de documentación.​
 
-Resultados por Categoría
+# Resultados por Categoría
 - Seguridad: 0 problemas abiertos (calificación A)
 
 - Confiabilidad: 29 problemas abiertos (calificación C)
